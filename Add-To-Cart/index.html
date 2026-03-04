@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MK Stock Books</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/Mk-logo-modified.png">
+    <link rel="stylesheet" href="./assets/Css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">
+            <h1>MK <span>Stock</span> Books</h1>
+            <p class="tagline">Invest in Knowledge</p>
+        </div>
+
+        <div class="cart-wrapper" id="cart-icon">
+            <span class="cart-text">My Cart</span>
+            <span class="cart-badge" id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h2>Level Up Your Trading Game</h2>
+        <p>Handpicked books for serious investors & stock market learners.</p>
+    </section>
+
+    <section class="products-section">
+        <h2 class="section-title">Available Books</h2>
+        <div class="products-container" id="products-container"></div>
+    </section>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button id="close-cart">✖</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total Amount: ₹<span id="cart-total">0</span>
+            </div>
+            <button id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="./assets/JS/script.js"></script>
+</body>
+</html>
